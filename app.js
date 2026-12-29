@@ -50,6 +50,23 @@ const SYSTEMS = [
     embedHint: '所有保障資料皆已去識別化，可直接於此視窗或新分頁瀏覽',
     icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>`,
   },
+  {
+    id: 'health',
+    hotkey: '4',
+    name: '歷年健檢數據與趨勢總覽',
+    shortName: '歷年健檢總覽',
+    category: 'health',
+    categoryLabel: '健康 · 健檢追蹤',
+    accent: 'health',
+    dotColor: '#b91c4c',
+    url: 'https://neilyokuo.github.io/health-checkup/',
+    displayUrl: 'neilyokuo.github.io/health-checkup',
+    description:
+      '去識別化民國 106–114 年個人健檢趨勢儀表板，整合體位、血壓、血脂、血糖、腎功能與純音聽力圖視覺化分析及追蹤清單。',
+    features: ['歷年紅字與趨勢圖', '純音聽力圖對比', '個人追蹤行動清單'],
+    embedHint: '所有健檢數據皆已去識別化，可直接於此視窗或新分頁瀏覽',
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg>`,
+  },
 ];
 
 const STORAGE_KEYS = {

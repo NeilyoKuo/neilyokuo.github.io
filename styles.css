@@ -18,6 +18,8 @@
   --accent-cycling-soft: rgba(184, 74, 20, 0.09);
   --accent-insurance: #1b6550;
   --accent-insurance-soft: rgba(27, 101, 80, 0.09);
+  --accent-health: #b91c4c;
+  --accent-health-soft: rgba(185, 28, 76, 0.09);
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -45,6 +47,8 @@
   --accent-cycling-soft: rgba(240, 140, 84, 0.14);
   --accent-insurance: #52b798;
   --accent-insurance-soft: rgba(82, 183, 152, 0.14);
+  --accent-health: #f47292;
+  --accent-health-soft: rgba(244, 114, 146, 0.14);
 }
 
 *,
@@ -394,6 +398,11 @@ a {
 .system-card[data-accent='insurance'] .card-icon {
   background-color: var(--accent-insurance-soft);
   color: var(--accent-insurance);
+}
+
+.system-card[data-accent='health'] .card-icon {
+  background-color: var(--accent-health-soft);
+  color: var(--accent-health);
 }
 
 .card-meta-right {
