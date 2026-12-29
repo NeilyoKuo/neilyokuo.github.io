@@ -1,0 +1,9 @@
+{
+  "name": "個人系統整合入口",
+  "short_name": "系統入口",
+  "description": "集中管理 RSB 物料庫存、VeloMind AI 單車教練與家庭保險總覽的整合入口",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6F5F1",
+  "theme_color": "#18181B"
+}
