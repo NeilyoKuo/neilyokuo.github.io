@@ -67,6 +67,23 @@ const SYSTEMS = [
     embedHint: '所有健檢數據皆已去識別化，可直接於此視窗或新分頁瀏覽',
     icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg>`,
   },
+  {
+    id: 'weight-journey',
+    hotkey: '5',
+    name: '443 天減重與健康日誌',
+    shortName: '太太減重日誌',
+    category: 'health',
+    categoryLabel: '健康 · 體重日誌',
+    accent: 'wellness',
+    dotColor: '#0d9488',
+    url: 'https://neilyokuo.github.io/weight-journey/',
+    displayUrl: 'neilyokuo.github.io/weight-journey',
+    description:
+      '去識別化 443 天每日體重與劑量階段趨勢儀表板，整合 7 日均線、六大用藥階段成效、停滯期解析與飲水／運動／排便關聯分析。',
+    features: ['443天體重曲線', '劑量階段成效', '習慣關聯分析'],
+    embedHint: '所有體重日誌皆已去識別化，可直接於此視窗或新分頁瀏覽',
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>`,
+  },
 ];
 
 const STORAGE_KEYS = {
