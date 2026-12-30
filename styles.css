@@ -22,6 +22,8 @@
   --accent-health-soft: rgba(185, 28, 76, 0.09);
   --accent-wellness: #0d9488;
   --accent-wellness-soft: rgba(13, 148, 136, 0.1);
+  --accent-emergency: #d95d39;
+  --accent-emergency-soft: rgba(217, 93, 57, 0.11);
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -53,6 +55,8 @@
   --accent-health-soft: rgba(244, 114, 146, 0.14);
   --accent-wellness: #2dd4bf;
   --accent-wellness-soft: rgba(45, 212, 191, 0.15);
+  --accent-emergency: #f28b6b;
+  --accent-emergency-soft: rgba(242, 139, 107, 0.15);
 }
 
 *,
@@ -412,6 +416,11 @@ a {
 .system-card[data-accent='wellness'] .card-icon {
   background-color: var(--accent-wellness-soft);
   color: var(--accent-wellness);
+}
+
+.system-card[data-accent='emergency'] .card-icon {
+  background-color: var(--accent-emergency-soft);
+  color: var(--accent-emergency);
 }
 
 .card-meta-right {
