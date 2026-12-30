@@ -84,6 +84,23 @@ const SYSTEMS = [
     embedHint: '所有體重日誌皆已去識別化，可直接於此視窗或新分頁瀏覽',
     icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>`,
   },
+  {
+    id: 'emergency-kit',
+    hotkey: '6',
+    name: '家安防災｜家庭避難物資管家',
+    shortName: '家庭防災物資',
+    category: 'family',
+    categoryLabel: '家庭 · 避難防災',
+    accent: 'emergency',
+    dotColor: '#d95d39',
+    url: 'https://neilyokuo.github.io/family-emergency-kit/',
+    displayUrl: 'neilyokuo.github.io/family-emergency-kit',
+    description:
+      '專為 2 大 1 小二女童台灣家庭設計的避難包與居家備災清單，支援動態人數份量試算、女童負重檢核、效期雷達滾動替換與可列印防災聯絡卡。',
+    features: ['四層分袋與負重監控', '效期雷達滾動替換', '可列印防災聯絡卡'],
+    embedHint: '盤點進度自動儲存於本機瀏覽器，並支援 JSON 匯出與家人同步',
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>`,
+  },
 ];
 
 const STORAGE_KEYS = {
